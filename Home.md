@@ -178,7 +178,7 @@ Funky                        6 (0.0%)
 Virginia Tech                3 (0.0%)
 ```
 
-## Employers with the most hackers (total 544)
+## Employers with the most hackers (total 652)
 
 ```
 (Unknown)                  442 (67.8%)
